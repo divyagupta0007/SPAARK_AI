@@ -1,7 +1,8 @@
 INTENTS = {
-    "GREETING": ["hello", "hi", "hey", "hey jarvis"],
-    "EXIT": ["stop", "exit", "quit", "shutdown"],
-    "UTILITY": ["time", "date"],
-    "SYSTEM": ["open", "launch", "start"],
-    "INFO": ["what is", "define", "explain"],
+    "EXIT": ["exit", "quit", "stop", "bye"],
+    "GREETING": ["hi", "hello", "hey"],
+    "UTILITY": ["time", "date", "calculate"],
+    "SYSTEM": ["open", "close", "start"],
+    "INFO": ["what", "who", "define", "explain"],
+    "LEARN": ["learn this", "teach you", "remember this"]
 }
